@@ -70,4 +70,4 @@ Scores are LilyPond sources, one folder per chapter (`book/figures/<chapter>/not
 
 The script fails if a figure is wider than the common width; shorten the music or let it break into a second system rather than raising the width, since the width is what keeps the notation the same size everywhere. Commit the `.ly` sources and the rendered `.svg` files together.
 
-One notation figure is written by a notebook rather than by hand: the Markov tune cell in machine listening writes `figures/machine-listening/notation/markov-tune.ly`, calls the same render script and shows the SVG as cell output. Do not edit that source; rerun the cell.
+One notation figure is written by a notebook rather than by hand: the Markov tune cell in machine listening writes `figures/machine-listening/notation/markov-tune.ly`, calls the same render script, and the markdown cell after it shows the SVG with an `{image}` directive. Do not edit that source; rerun the cell.
