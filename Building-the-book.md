@@ -7,7 +7,7 @@ A virtual environment in the repository root with the pinned requirements:
     python3 -m venv venv
     venv/bin/pip install -r requirements.txt
 
-`requirements.txt` pins `mystmd`; the deploy workflow installs the same file, so change the pin in one place. The notebooks use matplotlib, numpy, scipy, librosa, pandas and music21. LilyPond 2.24 or later is needed for the notation figures and for the Markov tune cell in machine listening (`lilypond --version`).
+`requirements.txt` pins `mystmd`; the deploy workflow installs the same file, so change the pin in one place. The site theme is pinned as well, in `book/myst.yml` (`site.template`, a release of `jupyter-book/myst-theme`), because the theme's `main` branch is fetched afresh on every CI build and in November 2026 it moved ahead of mystmd 1.6.0, which made the build hang until the workflow timeout. Upgrade mystmd and the theme together: raise the pin in `requirements.txt`, point `site.template` at the matching theme release, delete `book/_build/templates/` and build locally before pushing. The notebooks use matplotlib, numpy, scipy, librosa, pandas and music21. LilyPond 2.24 or later is needed for the notation figures and for the Markov tune cell in machine listening (`lilypond --version`).
 
 ## Local server
 
