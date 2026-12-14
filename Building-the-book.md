@@ -1,5 +1,3 @@
-# Building the book
-
 ## Environment
 
 A virtual environment in the repository root with the pinned requirements:

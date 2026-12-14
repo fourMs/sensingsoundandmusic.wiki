@@ -1,5 +1,3 @@
-# Web apps
-
 The interactive examples are small browser apps in `book/apps/`, one folder per app with a single `index.html` holding its CSS and JavaScript. They use the Web Audio API and, where needed, the camera and microphone; most make no external requests. `hand-synth` loads MediaPipe and its hand model from public hosts when started.
 
 `book/apps/README.md` describes the folder and `book/apps/README-content.md` describes the apps one by one. The first of them, the video visualiser, was adapted from [VideoViz](https://github.com/alexarje/videoviz) (GPL-3.0), vendored here until October 2026.

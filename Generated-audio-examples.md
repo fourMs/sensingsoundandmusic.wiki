@@ -1,5 +1,3 @@
-# Generated audio examples
-
 The machine-listening chapter runs one recording through the whole pipeline: the first 93 s of John Coltrane's "My Favorite Things" (`book/audio/week6_audio_ex_2_coltrane_myfavthings.mp3`, mono, 22.05 kHz). Several of its examples are produced by neural networks that are too large to run inside the notebook build, so they are generated once by the scripts in `tools/`, stored under `book/audio/`, and read by the cells. Each output folder has a `meta.json` with the model, prompt, seed and run time, which the cells print, so that nothing about the runs is typed into the prose.
 
 | Folder | Produced by | Contents |
